@@ -1,0 +1,98 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    height: 100vh;
+
+    /* 🌸 fond chic rose/beige */
+    background: linear-gradient(135deg, #f6d5d5, #f3e7d3);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Formulaire glass */
+.formulaire {
+    width: 320px;
+    padding: 25px;
+    border-radius: 15px;
+
+    /* ✨ effet transparent chic */
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(12px);
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* Titre */
+.formulaire h2 {
+    margin-bottom: 20px;
+    color: #6b4f4f;
+}
+
+/* Champs */
+.input-box {
+    position: relative;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+/* Icônes */
+.input-box i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #b08968;
+}
+
+/* Inputs */
+.input-box input,
+.input-box textarea {
+    width: 100%;
+    padding: 12px 12px 12px 38px;
+
+    border: 1px solid rgba(176, 137, 104, 0.4);
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.4);
+    outline: none;
+}
+
+/* textarea */
+.input-box textarea {
+    height: 100px;
+    resize: none;
+}
+
+/* Bouton */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(135deg, #d8a7a7, #e6c9a8);
+    color: white;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* hover bouton */
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+
+
